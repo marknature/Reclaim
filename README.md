@@ -133,15 +133,15 @@ The system is engineered around the principle that:
 ## Documentation Suite
 
 The complete engineering, security, and operational documentation is located in the root repository:
-- [PROJECT_PLAN.md](file:///c:/Users/USER%202/Reclaim/PROJECT_PLAN.md): Scope, milestones, WBS, and roadmap.
-- [ARCHITECTURE.md](file:///c:/Users/USER%202/Reclaim/ARCHITECTURE.md): System architecture, diagrams, component interfaces, and database schemas.
-- [SECURITY.md](file:///c:/Users/USER%202/Reclaim/SECURITY.md): Threat model, authentication, authorization, and administrative blinding.
-- [PRIVACY.md](file:///c:/Users/USER%202/Reclaim/PRIVACY.md): GDPR data governance, privacy rights, and zero-knowledge principles.
-- [AI_SAFETY.md](file:///c:/Users/USER%202/Reclaim/AI_SAFETY.md): 4-tier risk classification, medical non-replacement, and safety benchmarks.
-- [DEPLOYMENT.md](file:///c:/Users/USER%202/Reclaim/DEPLOYMENT.md): Production deployment with Docker Compose, Nginx SSL, and environment variables.
-- [TESTING.md](file:///c:/Users/USER%202/Reclaim/TESTING.md): Quality assurance strategy, unit testing, and AI crisis benchmarks.
-- [CHANGELOG.md](file:///c:/Users/USER%202/Reclaim/CHANGELOG.md): Historical versions and changes.
-- [DEVELOPMENT_STATUS.md](file:///c:/Users/USER%202/Reclaim/DEVELOPMENT_STATUS.md): Complete feature checklist and verification status.
+- [PROJECT_PLAN.md](./PROJECT_PLAN.md): Scope, milestones, WBS, and roadmap.
+- [ARCHITECTURE.md](./ARCHITECTURE.md): System architecture, diagrams, component interfaces, and database schemas.
+- [SECURITY.md](./SECURITY.md): Threat model, authentication, authorization, and administrative blinding.
+- [PRIVACY.md](./PRIVACY.md): GDPR data governance, privacy rights, and zero-knowledge principles.
+- [AI_SAFETY.md](./AI_SAFETY.md): 4-tier risk classification, medical non-replacement, and safety benchmarks.
+- [DEPLOYMENT.md](./DEPLOYMENT.md): Production deployment with Docker Compose, Nginx SSL, and environment variables.
+- [TESTING.md](./TESTING.md): Quality assurance strategy, unit testing, and AI crisis benchmarks.
+- [CHANGELOG.md](./CHANGELOG.md): Historical versions and changes.
+- [DEVELOPMENT_STATUS.md](./DEVELOPMENT_STATUS.md): Complete feature checklist and verification status.
 
 ---
 
